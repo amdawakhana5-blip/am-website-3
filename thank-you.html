@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ur" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="google" content="notranslate" />
+
+  <title>Order Confirmed | AM Unani &amp; Herbal Labs</title>
+  <meta name="description" content="Order confirmation page for AM Unani & Herbal Labs - A.M Vitality Tablet." />
+
+  <link rel="icon" href="logo.png" type="image/png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Gulzar&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Cinzel"', 'serif'],
+            urdu: ["'Noto Nastaliq Urdu'", "'Gulzar'", 'serif'],
+            gulzar: ["'Gulzar'", "'Noto Nastaliq Urdu'", 'serif']
+          },
+          colors: {
+            emeraldDeep: '#062C22',
+            emeraldRich: '#0B4635',
+            goldRoyal: '#C89B3C',
+            goldLight: '#F3E5AB',
+            ivoryBg: '#FAF8F3',
+            terracottaWarm: '#B45309',
+            sapphireSlate: '#1E3A5F'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- ============================================================== -->
+  <!-- META PIXEL CODE (AM STORE WEB DATASET - PURCHASE EVENT)          -->
+  <!-- ============================================================== -->
+  <script>
+    const CURRENT_PIXEL_ID = '4731333547192871';
+
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', CURRENT_PIXEL_ID);
+    fbq('track', 'PageView');
+
+    (function trackPurchaseOnce() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const rawVal = parseFloat(params.get('val') || '2299');
+        const value = isNaN(rawVal) ? 2299.00 : rawVal;
+        const pkg = params.get('pkg') || 'AM Vitality Tablet';
+        const phone = params.get('phone') || '';
+        const eventId = 'order_' + (phone || 'guest') + '_' + Math.round(value) + '_' + (params.get('name') || '').trim().slice(0, 12);
+
+        if (!sessionStorage.getItem('fb_purchase_fired_' + eventId)) {
+          fbq('track', 'Purchase', {
+            currency: 'PKR',
+            value: value,
+            content_name: pkg,
+            content_type: 'product'
+          }, { eventID: eventId });
+          sessionStorage.setItem('fb_purchase_fired_' + eventId, '1');
+        }
+      } catch (e) {
+        console.warn('Meta Purchase tracking fallback:', e);
+      }
+    })();
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=4731333547192871&ev=PageView&noscript=1"
+      alt="Meta Pixel" />
+  </noscript>
+
+  <style>
+    .urdu-compact {
+      font-family: 'Noto Nastaliq Urdu', 'Gulzar', serif;
+      line-height: 2.05 !important;
+    }
+    .urdu-heading {
+      font-family: 'Gulzar', 'Noto Nastaliq Urdu', serif;
+      line-height: 1.9 !important;
+    }
+
+    /* Vibrant Full-Page Multicolor Moving Aurora & Spectrum Background */
+    .multicolor-spectrum-bg {
+      background-color: #061A1E;
+      background-image:
+        radial-gradient(circle at 10% 12%, rgba(245, 158, 11, 0.45) 0%, transparent 42%),
+        radial-gradient(circle at 88% 15%, rgba(236, 72, 153, 0.38) 0%, transparent 45%),
+        radial-gradient(circle at 82% 85%, rgba(59, 130, 246, 0.44) 0%, transparent 46%),
+        radial-gradient(circle at 16% 86%, rgba(16, 185, 129, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.28) 0%, transparent 55%),
+        linear-gradient(125deg, #062C22 0%, #0F4C5C 28%, #3B1D5E 58%, #7C2D12 82%, #062C22 100%);
+      background-size: 200% 200%;
+      animation: spectrumFlow 10s ease-in-out infinite;
+    }
+
+    @keyframes spectrumFlow {
+      0% { background-position: 0% 20%; }
+      50% { background-position: 100% 80%; }
+      100% { background-position: 0% 20%; }
+    }
+
+    .pattern-overlay {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+
+    @keyframes floatOrb {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(22px, -18px) scale(1.15); }
+    }
+    .animate-orb-a { animation: floatOrb 7s ease-in-out infinite; }
+    .animate-orb-b { animation: floatOrb 9s ease-in-out infinite reverse; }
+
+    /* Floating Sparkles / Celebration Particles */
+    @keyframes particleRise {
+      0% { transform: translateY(15px) scale(0.8) rotate(0deg); opacity: 0.25; }
+      50% { opacity: 0.9; }
+      100% { transform: translateY(-25px) scale(1.15) rotate(180deg); opacity: 0.25; }
+    }
+    .sparkle-dot {
+      animation: particleRise 4.5s ease-in-out infinite;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.93) translateY(12px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-pop {
+      animation: popIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes pulseRing {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55), 0 18px 40px rgba(0, 0, 0, 0.4); }
+      50% { box-shadow: 0 0 0 8px rgba(245, 158, 11, 0), 0 22px 50px rgba(0, 0, 0, 0.5); }
+    }
+    .card-royal-glow {
+      animation: pulseRing 3s ease-in-out infinite;
+    }
+
+    @keyframes checkBounce {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      50% { transform: scale(1.08) rotate(4deg); }
+    }
+    .animate-check-badge {
+      animation: checkBounce 2.6s ease-in-out infinite;
+    }
+
+    .vip-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .vip-shimmer::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 50%;
+      height: 200%;
+      background: linear-gradient(to right, transparent, rgba(255,255,255,0.45), transparent);
+      transform: rotate(25deg);
+      animation: sweep 2.6s infinite;
+    }
+    @keyframes sweep {
+      0% { left: -60%; }
+      45%, 100% { left: 130%; }
+    }
+  </style>
+</head>
+
+<body class="multicolor-spectrum-bg min-h-[100dvh] flex flex-col justify-center items-center p-2.5 sm:p-5 relative overflow-x-hidden text-slate-900">
+
+  <!-- Full-Page Multicolor Glowing Orbs & Animated Sparkles -->
+  <div class="fixed inset-0 pattern-overlay pointer-events-none z-0"></div>
+  <div class="fixed -top-20 -left-20 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gradient-to-tr from-amber-400/40 via-rose-500/35 to-purple-500/35 blur-3xl pointer-events-none animate-orb-a z-0"></div>
+  <div class="fixed top-1/4 -right-20 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gradient-to-bl from-cyan-400/40 via-emerald-400/35 to-blue-600/35 blur-3xl pointer-events-none animate-orb-b z-0"></div>
+  <div class="fixed -bottom-20 left-1/4 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gradient-to-tr from-fuchsia-500/35 via-amber-400/35 to-teal-400/35 blur-3xl pointer-events-none animate-orb-a z-0"></div>
+
+  <!-- Floating Decorative Stars on Backdrop -->
+  <span class="fixed top-8 left-8 text-amber-300 text-lg pointer-events-none sparkle-dot z-0">✦</span>
+  <span class="fixed top-14 right-10 text-cyan-300 text-xl pointer-events-none sparkle-dot z-0" style="animation-delay: 1s;">✦</span>
+  <span class="fixed bottom-12 left-10 text-pink-300 text-lg pointer-events-none sparkle-dot z-0" style="animation-delay: 2s;">✦</span>
+  <span class="fixed bottom-10 right-12 text-emerald-300 text-xl pointer-events-none sparkle-dot z-0" style="animation-delay: 1.5s;">✦</span>
+
+  <!-- Compact Screen-Fit Luxury Confirmation Card -->
+  <main class="relative z-10 w-full max-w-xl mx-auto animate-pop">
+    <div class="card-royal-glow bg-gradient-to-br from-white via-[#FFFDF7] to-amber-50/95 border-2 border-goldRoyal rounded-3xl overflow-hidden relative">
+      
+      <!-- Top Multicolor Ribbon Bar -->
+      <div class="h-2 w-full bg-gradient-to-r from-emeraldDeep via-terracottaWarm via-goldRoyal via-rose-600 to-sapphireSlate"></div>
+
+      <div class="p-4 sm:p-6 md:p-7 space-y-3.5 sm:space-y-4">
+        
+        <!-- Compact Brand & Status Row -->
+        <div class="flex items-center justify-between gap-2 pb-2.5 border-b border-goldRoyal/30">
+          <div class="flex items-center gap-2.5">
+            <img src="logo.png" alt="AM Unani & Herbal Labs" class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white p-0.5 border-2 border-goldRoyal shadow object-contain" />
+            <div>
+              <div class="font-display font-black text-xs sm:text-sm text-emeraldDeep leading-tight">AM UNANI &amp; HERBAL LABS</div>
+              <div class="text-[11px] font-bold text-terracottaWarm urdu-compact" dir="rtl">اے ایم دواخانہ</div>
+            </div>
+          </div>
+          <span class="bg-gradient-to-r from-emeraldDeep to-sapphireSlate text-goldLight text-[10px] sm:text-xs font-extrabold px-3 py-1 rounded-full border border-goldRoyal/60 shadow-sm">
+            ✓ Confirmed
+          </span>
+        </div>
+
+        <!-- Compact Success Header -->
+        <div class="flex items-center justify-center gap-3 text-center">
+          <div class="w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-gradient-to-br from-emerald-100 via-amber-100 to-sky-100 border-2 border-emeraldRich text-emeraldRich flex items-center justify-center text-xl sm:text-2xl shadow shrink-0 animate-check-badge">
+            ✓
+          </div>
+          <div class="text-left">
+            <h1 class="font-display text-lg sm:text-2xl font-black text-emeraldDeep leading-tight">
+              Order Confirmed!
+            </h1>
+            <p class="text-sm sm:text-lg font-bold text-terracottaWarm urdu-heading" dir="rtl">
+              آپ کا آرڈر کامیابی سے موصول ہو گیا ہے!
+            </p>
+          </div>
+        </div>
+
+        <!-- Delivery & Team Call Notice -->
+        <div class="bg-gradient-to-r from-emerald-50 via-amber-50 to-sky-50 border border-goldRoyal/60 rounded-2xl p-3 sm:p-4 space-y-1.5 shadow-sm">
+          <div class="flex items-center gap-2.5" dir="rtl">
+            <span class="text-xl shrink-0">🚚</span>
+            <p class="text-xs sm:text-base font-bold text-emeraldDeep urdu-compact text-right flex-1">
+              آپ کا آرڈر <strong>2 سے 3 دن</strong> میں ڈیلیور ہو جائے گا اور ہماری ٹیم جلد ہی آپ سے کانٹیکٹ کرے گی۔
+            </p>
+          </div>
+          <div class="pt-1.5 border-t border-goldRoyal/25 text-[11px] sm:text-xs font-semibold text-slate-700 flex items-center justify-between gap-2">
+            <span>📦 Delivery: <strong class="text-emeraldDeep">2–3 Days</strong></span>
+            <span>📞 Team: <strong class="text-terracottaWarm">Will Contact Soon</strong></span>
+          </div>
+        </div>
+
+        <!-- Compact 2-Column Order Summary Grid -->
+        <div class="bg-white/95 border border-goldRoyal/45 rounded-2xl p-3 sm:p-4 text-[11px] sm:text-xs grid grid-cols-2 gap-x-3 gap-y-2 shadow-inner">
+          <div><span class="text-slate-500 block">Name</span><strong id="ty-name" class="text-emeraldDeep font-extrabold">—</strong></div>
+          <div><span class="text-slate-500 block">Phone</span><strong id="ty-phone" class="font-mono text-slate-900 font-bold">—</strong></div>
+          <div><span class="text-slate-500 block">City</span><strong id="ty-city" class="text-slate-900 font-bold">—</strong></div>
+          <div><span class="text-slate-500 block">Payment</span><strong class="text-sapphireSlate font-extrabold">Free Cash on Delivery</strong></div>
+          <div class="col-span-2 pt-1 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-slate-500">Package:</span>
+            <strong id="ty-pkg" class="text-emerald-700 font-extrabold">—</strong>
+          </div>
+        </div>
+
+        <!-- Compact Action Buttons -->
+        <div class="grid grid-cols-2 gap-2.5 pt-0.5">
+          <a href="index.html"
+             class="py-2.5 sm:py-3 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-800 font-extrabold text-[11px] sm:text-xs text-center transition-all">
+            &larr; Back to Store
+          </a>
+          <a href="https://wa.me/923150894064?text=Salam,%20maine%20AM%20Vitality%20ka%20order%20place%20kiya%20hai."
+             target="_blank" rel="noopener noreferrer"
+             class="vip-shimmer py-2.5 sm:py-3 px-3 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-700 hover:to-teal-800 text-white font-extrabold text-[11px] sm:text-xs text-center shadow-lg transition-all">
+            WhatsApp Support
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get('name');
+    const phone = params.get('phone');
+    const city = params.get('city');
+    const pkg = params.get('pkg');
+
+    if (name) document.getElementById('ty-name').textContent = name;
+    if (phone) document.getElementById('ty-phone').textContent = phone;
+    if (city) document.getElementById('ty-city').textContent = city;
+    if (pkg) document.getElementById('ty-pkg').textContent = pkg;
+  </script>
+</body>
+</html>
