@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="ur" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="google" content="notranslate" />
+
+  <title>AM Dawakhana | Home & All Products — AM Unani & Herbal Labs</title>
+  <meta name="description" content="AM Unani & Herbal Labs Official Store - AM Vitality Herbal Tablets, Safoof-e-Khas, Majoon-e-Khas & Tila-e-Khas. 100% pure Himalayan herbal wellness with Free Cash on Delivery across Pakistan." />
+
+  <!-- Favicons -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Gulzar&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Cinzel"', 'serif'],
+            urdu: ["'Noto Nastaliq Urdu'", "'Gulzar'", 'serif'],
+            gulzar: ["'Gulzar'", "'Noto Nastaliq Urdu'", 'serif']
+          },
+          colors: {
+            emeraldDeep: '#062C22',
+            emeraldRich: '#0B4635',
+            goldRoyal: '#C89B3C',
+            goldLight: '#F3E5AB',
+            ivoryBg: '#FAF8F3',
+            terracottaWarm: '#B45309',
+            sapphireSlate: '#1E3A5F'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- META PIXEL CODE (MAXUP DATASET - PRESERVED) -->
+  <script>
+    const CURRENT_PIXEL_ID = '3275699949306941';
+
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', CURRENT_PIXEL_ID);
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=3275699949306941&ev=PageView&noscript=1"
+      alt="Meta Pixel" />
+  </noscript>
+
+  <style>
+    .urdu-font {
+      font-family: 'Noto Nastaliq Urdu', 'Gulzar', serif;
+      line-height: 2.55 !important;
+    }
+    .urdu-compact {
+      font-family: 'Noto Nastaliq Urdu', 'Gulzar', serif;
+      line-height: 2.05 !important;
+    }
+    .urdu-heading {
+      font-family: 'Gulzar', 'Noto Nastaliq Urdu', serif;
+      line-height: 1.95 !important;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .bg-botanical-grid {
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(200, 155, 60, 0.12) 0%, transparent 28%),
+        radial-gradient(circle at 88% 12%, rgba(11, 70, 53, 0.08) 0%, transparent 32%),
+        radial-gradient(rgba(200, 155, 60, 0.16) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+    }
+
+    .vip-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .vip-shimmer::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 50%;
+      height: 200%;
+      background: linear-gradient(to right, transparent, rgba(255,255,255,0.42), transparent);
+      transform: rotate(25deg);
+      animation: sweep 2.8s infinite;
+    }
+    @keyframes sweep {
+      0% { left: -60%; }
+      45%, 100% { left: 130%; }
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .animate-gradient-flow {
+      background-size: 220% 220%;
+      animation: gradientShift 8s ease infinite;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.95) translateY(12px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-pop {
+      animation: popIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .product-card {
+      transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.32s ease, border-color 0.32s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 40px -14px rgba(6, 44, 34, 0.22);
+    }
+
+    .store-square-frame {
+      aspect-ratio: 1 / 1;
+      width: 100%;
+      overflow: hidden;
+      background: linear-gradient(145deg, #FBF8F1 0%, #EFE9DA 100%);
+    }
+    .store-square-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .thumb-btn {
+      transition: all 0.22s ease;
+    }
+    .thumb-btn.active-thumb {
+      border-color: #C89B3C;
+      box-shadow: 0 0 0 3px rgba(200, 155, 60, 0.35);
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+<body class="bg-ivoryBg bg-botanical-grid text-slate-900 font-sans antialiased overflow-x-hidden selection:bg-emeraldRich selection:text-goldLight pb-20 sm:pb-0">
+
+  <!-- 1. TOP ANNOUNCEMENT & LIVE OFFER BAR -->
+  <div class="bg-gradient-to-r from-emeraldDeep via-sapphireSlate to-emeraldDeep animate-gradient-flow text-white border-b border-goldRoyal/50 py-2 px-3 sm:px-6 relative z-50">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2 font-bold text-goldLight">
+        <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping shrink-0"></span>
+        <span>Free Cash on Delivery Nationwide</span>
+        <span class="text-goldRoyal hidden sm:inline">•</span>
+        <span class="urdu-compact hidden md:inline" dir="rtl">پورے پاکستان میں مفت کیش آن ڈیلیوری</span>
+      </div>
+
+      <div class="flex items-center gap-1.5 font-mono shrink-0">
+        <span class="text-[11px] uppercase tracking-wider text-amber-200 hidden sm:inline">Flash Offer:</span>
+        <div class="bg-emeraldDeep/90 border border-goldRoyal/60 px-2 py-0.5 rounded font-extrabold text-goldLight text-xs">
+          <span id="cd-h">01</span>h
+        </div>
+        <span class="text-goldRoyal font-bold">:</span>
+        <div class="bg-emeraldDeep/90 border border-goldRoyal/60 px-2 py-0.5 rounded font-extrabold text-goldLight text-xs">
+          <span id="cd-m">45</span>m
+        </div>
+        <span class="text-goldRoyal font-bold">:</span>
+        <div class="bg-emeraldDeep/90 border border-goldRoyal/60 px-2 py-0.5 rounded font-extrabold text-goldLight text-xs">
+          <span id="cd-s">20</span>s
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. HEADER WITH SEPARATE PAGE NAVIGATION (Home -> All Product -> About Us) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b-2 border-goldRoyal/50 shadow-md">
+    <div class="h-1 w-full bg-gradient-to-r from-emeraldDeep via-terracottaWarm via-goldRoyal to-sapphireSlate"></div>
+
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex items-center justify-between gap-2 sm:gap-3">
+      <a href="index.html" class="flex items-center gap-2 sm:gap-2.5 group shrink-0">
+        <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full p-0.5 bg-gradient-to-tr from-terracottaWarm via-goldRoyal to-emeraldRich shadow transition-transform group-hover:scale-105">
+          <img src="logo.png" alt="AM Dawakhana" class="w-full h-full object-contain rounded-full bg-white p-0.5" />
+        </div>
+        <div>
+          <div class="font-display font-black text-xs sm:text-lg tracking-wide text-emeraldDeep leading-tight group-hover:text-terracottaWarm transition-colors">
+            AM DAWAKHANA
+          </div>
+          <div class="flex items-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs text-emeraldRich font-bold">
+            <span class="hidden sm:inline">AM Unani &amp; Herbal Labs</span>
+            <span class="text-goldRoyal hidden sm:inline">•</span>
+            <span class="urdu-compact text-terracottaWarm" dir="rtl">اے ایم دواخانہ</span>
+          </div>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation" class="hidden md:flex items-center gap-1.5 text-xs lg:text-sm font-extrabold bg-gradient-to-r from-ivoryBg via-amber-50/70 to-ivoryBg p-1.5 rounded-full border-2 border-goldRoyal/55 shadow-inner">
+        <a id="nav-home" href="index.html" data-nav="home" class="px-4 py-1.5 rounded-full bg-gradient-to-r from-emeraldDeep to-emeraldRich text-goldLight shadow-sm ring-1 ring-goldRoyal/70 transition-all whitespace-nowrap">Home</a>
+        <a id="nav-products" href="all-products.html" data-nav="products" class="px-4 py-1.5 rounded-full text-slate-700 hover:bg-amber-50 hover:text-terracottaWarm transition-all whitespace-nowrap">All Product</a>
+        <a id="nav-about" href="about.html" data-nav="about" class="px-4 py-1.5 rounded-full text-slate-700 hover:bg-slate-100 hover:text-sapphireSlate transition-all whitespace-nowrap">About Us</a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <a href="https://wa.me/923150894064?text=Salam,%20mujhe%20AM%20Vitality%20Herbal%20Supplement%20ke%20baray%20mein%20maloomat%20chahiye."
+           target="_blank" rel="noopener noreferrer"
+           aria-label="WhatsApp Chat"
+           class="bg-emerald-600 hover:bg-emerald-700 text-white border border-emerald-700 font-extrabold px-2.5 sm:px-3.5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm flex items-center gap-1.5 shadow-sm transition-all whitespace-nowrap">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.124-.669-1.612-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          <span class="hidden sm:inline">WhatsApp</span>
+        </a>
+
+        <button type="button" onclick="openOrderFormPopup('1 Bottle (20 Tablets) - Rs. 2,299')"
+                class="vip-shimmer bg-gradient-to-r from-emeraldDeep via-terracottaWarm to-emeraldDeep animate-gradient-flow text-goldLight border border-goldRoyal font-extrabold px-3 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm uppercase tracking-wider shadow whitespace-nowrap">
+          Order Now
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Quick Page Bar -->
+    <div class="md:hidden px-3 pb-2.5 pt-0.5 flex items-center gap-2 overflow-x-auto no-scrollbar text-xs font-extrabold">
+      <a id="mnav-home" href="index.html" data-nav="home" class="px-3.5 py-1.5 rounded-full bg-emeraldDeep text-goldLight shadow-sm ring-1 ring-goldRoyal/70 shrink-0">Home</a>
+      <a id="mnav-products" href="all-products.html" data-nav="products" class="px-3.5 py-1.5 rounded-full bg-white text-slate-700 border border-slate-200 shrink-0">All Product</a>
+      <a id="mnav-about" href="about.html" data-nav="about" class="px-3.5 py-1.5 rounded-full bg-white text-slate-700 border border-slate-200 shrink-0">About Us</a>
+    </div>
+  </header>
+  <!-- HOME HERO SECTION -->
+  <section id="home-section" class="relative bg-emeraldDeep overflow-hidden border-b-4 border-goldRoyal">
+    <div class="max-w-7xl mx-auto relative">
+      <div class="relative w-full min-h-[420px] sm:min-h-[460px] lg:min-h-[520px] flex items-center">
+        <img src="hero-banner.jpg"
+             onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='11.png';}"
+             alt="AM Vitality Premium Herbal Product"
+             class="absolute inset-0 w-full h-full object-cover object-right sm:object-center" />
+        <div class="absolute inset-0 bg-gradient-to-b sm:bg-gradient-to-r from-emeraldDeep/95 via-emeraldDeep/85 sm:via-emeraldDeep/65 to-emeraldDeep/55 sm:to-transparent"></div>
+
+        <div class="relative z-10 w-full px-4 sm:px-10 lg:px-14 py-9 sm:py-14 max-w-2xl space-y-3.5 sm:space-y-5">
+          <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md border border-goldRoyal/60 px-3.5 py-1 rounded-full text-goldLight text-[11px] sm:text-xs font-extrabold uppercase tracking-wider">
+            <span>✦</span>
+            <span>AM Unani &amp; Herbal Labs</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight drop-shadow">
+            AM VITALITY
+          </h1>
+
+          <p class="text-goldLight text-base sm:text-2xl font-bold urdu-compact drop-shadow" dir="rtl">
+            خالص ہمالیائی جڑی بوٹیوں سے تیار کردہ معیاری ہربل سپلیمنٹ — روزمرہ توانائی اور چستی کے لیے
+          </p>
+
+          <p class="text-emerald-100/95 text-xs sm:text-base max-w-lg leading-relaxed">
+            Crafted with 12 authentic Unani botanicals for daily stamina, active physical energy, and natural vitality. Free Cash on Delivery across Pakistan.
+          </p>
+
+          <div class="flex flex-col xs:flex-row sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+            <button type="button" onclick="openOrderFormPopup('1 Bottle (20 Tablets) - Rs. 2,299')"
+                    class="vip-shimmer bg-gradient-to-r from-goldRoyal via-amber-400 to-goldRoyal text-emeraldDeep font-black px-6 sm:px-8 py-3.5 rounded-xl text-xs sm:text-base uppercase tracking-wider shadow-xl hover:scale-[1.02] transition-transform text-center">
+              Order Now — Rs. 2,299
+            </button>
+            <a href="all-products.html"
+               class="bg-white/15 hover:bg-white/25 backdrop-blur-md text-white border border-white/40 font-bold px-5 py-3.5 rounded-xl text-xs sm:text-sm transition-all text-center">
+              All Products &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL PRODUCTS CATALOG (Clicking AM Vitality opens separate product-am-vitality.html page) -->
+  <section id="all-products" class="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 scroll-mt-20">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 pb-4 border-b border-goldRoyal/40">
+      <div>
+        <span class="text-xs font-extrabold uppercase tracking-widest text-terracottaWarm">Storefront Catalog</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-black text-emeraldDeep mt-1">
+          All Products
+        </h2>
+        <p class="text-slate-600 text-xs sm:text-sm mt-1">Click AM Vitality to open its dedicated product &amp; ingredients page.</p>
+      </div>
+      <div class="text-right" dir="rtl">
+        <span class="inline-block bg-emeraldDeep text-goldLight text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full urdu-compact">
+          تمام مصنوعات — اے ایم دواخانہ
+        </span>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+      <!-- PRODUCT 1: AM VITALITY (LINKS TO DEDICATED PAGE product-am-vitality.html) -->
+      <div class="product-card group bg-white border-2 border-goldRoyal rounded-3xl overflow-hidden shadow-lg flex flex-col justify-between relative">
+        <div>
+          <a href="product-am-vitality.html" class="store-square-frame relative block">
+            <img src="vitality-main.jpg"
+                 onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='1.jpg';}"
+                 alt="AM Vitality Herbal Tablets"
+                 class="group-hover:scale-105 transition-transform duration-500" />
+            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow">
+              ✓ In Stock
+            </span>
+            <span class="absolute top-3 right-3 bg-emeraldDeep/90 text-goldLight border border-goldRoyal/60 text-[10px] font-bold px-2.5 py-1 rounded-full">
+              28% OFF
+            </span>
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent p-3 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity flex justify-center">
+              <span class="bg-white text-emeraldDeep text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow">
+                🔍 Open Product Page
+              </span>
+            </div>
+          </a>
+
+          <div class="p-4 sm:p-5 space-y-2">
+            <div class="flex items-center justify-between text-[11px] font-bold text-slate-500">
+              <span>AM Dawakhana</span>
+              <span class="text-amber-500">★★★★★ (4.9)</span>
+            </div>
+            <h3 class="font-display text-lg font-black text-emeraldDeep hover:text-terracottaWarm leading-snug">
+              <a href="product-am-vitality.html">AM Vitality Tablets</a>
+            </h3>
+            <p class="text-xs text-emeraldRich font-bold urdu-compact text-right" dir="rtl">
+              خالص جڑی بوٹیوں سے تیار کردہ روزمرہ توانائی اور اسٹیمینا سپلیمنٹ (20 ٹیبلٹس)
+            </p>
+            <div class="pt-1 flex items-baseline gap-2">
+              <span class="text-xl font-black text-emeraldDeep">Rs. 2,299</span>
+              <span class="text-xs text-slate-400 line-through font-bold">Rs. 3,200</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 pt-0 grid grid-cols-2 gap-2">
+          <button type="button" onclick="openOrderFormPopup('1 Bottle (20 Tablets) - Rs. 2,299')"
+                  class="vip-shimmer py-2.5 px-2 rounded-xl bg-gradient-to-r from-emeraldDeep to-terracottaWarm text-goldLight border border-goldRoyal/70 font-extrabold text-xs shadow transition-all text-center">
+            Order Now
+          </button>
+          <a href="product-am-vitality.html"
+             class="py-2.5 px-2 rounded-xl bg-ivoryBg hover:bg-emeraldDeep text-emeraldDeep hover:text-goldLight border-2 border-emeraldDeep font-extrabold text-xs shadow-sm transition-all text-center flex items-center justify-center">
+            Detail Page
+          </a>
+        </div>
+      </div>
+
+      <!-- PRODUCT 2: SAFOOF-E-KHAS (COMING SOON) -->
+      <div class="product-card bg-white border border-slate-200 hover:border-goldRoyal/70 rounded-3xl overflow-hidden shadow-md flex flex-col justify-between relative">
+        <div>
+          <div class="store-square-frame relative">
+            <img src="safoof-e-khas.jpg"
+                 onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='2.jpg';}"
+                 alt="Safoof-e-Khas" />
+            <span class="absolute top-3 right-3 bg-amber-500 text-emeraldDeep text-[11px] font-black px-3 py-1 rounded-full shadow uppercase tracking-wider">
+              Coming Soon
+            </span>
+          </div>
+          <div class="p-4 sm:p-5 space-y-2">
+            <div class="text-[11px] font-bold text-slate-500">AM Dawakhana • Herbal Powder</div>
+            <h3 class="font-display text-lg font-black text-emeraldDeep">Safoof-e-Khas</h3>
+            <p class="text-xs text-slate-600 urdu-compact text-right" dir="rtl">
+              سفوفِ خاص — روایتی یونانی جڑی بوٹیوں کا خالص مرکب (جلد دستیاب ہوگا)
+            </p>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Traditional finely-milled Unani botanical powder formulation crafted for daily wellness &amp; balance.
+            </p>
+          </div>
+        </div>
+        <div class="p-4 pt-0">
+          <button type="button" onclick="notifyComingSoon('Safoof-e-Khas')"
+                  class="w-full py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-400 text-amber-900 font-extrabold text-xs transition-all">
+            🔔 Coming Soon — Notify Me
+          </button>
+        </div>
+      </div>
+
+      <!-- PRODUCT 3: MAJOON-E-KHAS (COMING SOON) -->
+      <div class="product-card bg-white border border-slate-200 hover:border-goldRoyal/70 rounded-3xl overflow-hidden shadow-md flex flex-col justify-between relative">
+        <div>
+          <div class="store-square-frame relative">
+            <img src="majoon-e-khas.jpg"
+                 onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='3.jpg';}"
+                 alt="Majoon-e-Khas" />
+            <span class="absolute top-3 right-3 bg-amber-500 text-emeraldDeep text-[11px] font-black px-3 py-1 rounded-full shadow uppercase tracking-wider">
+              Coming Soon
+            </span>
+          </div>
+          <div class="p-4 sm:p-5 space-y-2">
+            <div class="text-[11px] font-bold text-slate-500">AM Dawakhana • Herbal Paste</div>
+            <h3 class="font-display text-lg font-black text-emeraldDeep">Majoon-e-Khas</h3>
+            <p class="text-xs text-slate-600 urdu-compact text-right" dir="rtl">
+              معجونِ خاص — خالص شہد، زعفران اور نایاب جڑی بوٹیوں کی شاہی معجون
+            </p>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Classical honey-infused Unani herbal paste enriched with saffron and traditional botanicals.
+            </p>
+          </div>
+        </div>
+        <div class="p-4 pt-0">
+          <button type="button" onclick="notifyComingSoon('Majoon-e-Khas')"
+                  class="w-full py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-400 text-amber-900 font-extrabold text-xs transition-all">
+            🔔 Coming Soon — Notify Me
+          </button>
+        </div>
+      </div>
+
+      <!-- PRODUCT 4: TILA-E-KHAS (COMING SOON) -->
+      <div class="product-card bg-white border border-slate-200 hover:border-goldRoyal/70 rounded-3xl overflow-hidden shadow-md flex flex-col justify-between relative">
+        <div>
+          <div class="store-square-frame relative">
+            <img src="tila-e-khas.jpg"
+                 onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='4.jpg';}"
+                 alt="Tila-e-Khas" />
+            <span class="absolute top-3 right-3 bg-slate-800 text-goldLight text-[11px] font-black px-3 py-1 rounded-full shadow uppercase tracking-wider">
+              Coming Soon
+            </span>
+          </div>
+          <div class="p-4 sm:p-5 space-y-2">
+            <div class="text-[11px] font-bold text-slate-500">AM Dawakhana • Herbal Dropper</div>
+            <h3 class="font-display text-lg font-black text-emeraldDeep">Tila-e-Khas</h3>
+            <p class="text-xs text-slate-600 urdu-compact text-right" dir="rtl">
+              طلائے خاص — خالص نباتاتی تیلوں کا روایتی یونانی فارمولا (جلد دستیاب ہوگا)
+            </p>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Traditional botanical oil infusion prepared through slow herbal extraction for external care.
+            </p>
+          </div>
+        </div>
+        <div class="p-4 pt-0">
+          <button type="button" onclick="notifyComingSoon('Tila-e-Khas')"
+                  class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-800 font-extrabold text-xs transition-all">
+            🔔 Coming Soon — Notify Me
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer id="store-footer" class="bg-gradient-to-br from-emeraldDeep via-emeraldDeep to-sapphireSlate text-white border-t-4 border-goldRoyal pt-12 pb-24 sm:pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/15">
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <img src="logo.png" alt="AM Dawakhana" class="w-12 h-12 rounded-full bg-white p-1 border-2 border-goldRoyal object-contain" />
+            <div>
+              <div class="font-display font-black text-lg text-goldLight">AM Unani &amp; Herbal Labs</div>
+              <div class="text-xs text-amber-200 font-semibold">Official Online Herbal Store</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-emerald-100/85 leading-relaxed">
+            Authentic Unani &amp; botanical wellness formulations prepared with pure Himalayan herbs for daily energy and vitality.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5">
+          <h4 class="font-display text-sm font-bold text-goldLight uppercase tracking-wider">Pages</h4>
+          <ul class="space-y-1.5 text-xs sm:text-sm text-emerald-100/85">
+            <li><a href="index.html" class="hover:text-goldLight">Home</a></li>
+            <li><a href="all-products.html" class="hover:text-goldLight">All Products</a></li>
+            <li><a href="about.html" class="hover:text-goldLight">About Us</a></li>
+            <li><a href="product-am-vitality.html" class="hover:text-goldLight">AM Vitality Product Page</a></li>
+            <li><a href="privacy-policy.html" class="hover:text-goldLight">Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-goldLight">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5 text-left md:text-right" dir="rtl">
+          <h4 class="text-xl font-bold text-goldLight urdu-heading">اے ایم دواخانہ</h4>
+          <div class="bg-white/10 border border-goldRoyal/35 rounded-2xl p-3 text-left text-xs text-amber-100" dir="ltr">
+            <div class="text-[10px] uppercase tracking-wider text-goldLight font-extrabold">📍 Clinic / Store Address</div>
+            <div class="font-semibold text-white mt-0.5">A.M Dawakhana, Near Bismillah Pul, Manzoor Colony Road, Mehmoodabad No. 6, Karachi</div>
+          </div>
+          <div class="pt-1" dir="ltr">
+            <a href="https://wa.me/923150894064" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-white/10 border border-goldRoyal/60 text-goldLight px-4 py-2 rounded-xl text-xs font-mono font-bold hover:bg-goldRoyal hover:text-emeraldDeep transition-all">
+              <span>📞 WhatsApp: +92 315 0894064</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="py-4 text-center text-[11px] text-emerald-200/75 max-w-4xl mx-auto">
+        Disclaimer: AM Vitality Tablet is a traditional herbal dietary supplement intended to support general wellness, daily stamina, and physical energy. It is not intended to diagnose, treat, cure, or prevent any disease.
+      </div>
+
+      <div class="pt-3 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-emerald-200/75">
+        <p>© 2026 AM Unani &amp; Herbal Labs. All Rights Reserved.</p>
+        <div class="flex items-center gap-3">
+          <a href="privacy-policy.html" class="hover:text-goldLight underline">Privacy Policy</a>
+          <span>•</span>
+          <a href="terms.html" class="hover:text-goldLight underline">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- POP-UP 1: ORDER FORM MODAL -->
+  <div id="order-form-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-gradient-to-br from-white via-ivoryBg to-amber-50/90 border-2 border-goldRoyal rounded-3xl max-w-lg w-full p-5 sm:p-7 shadow-2xl relative animate-pop my-auto">
+      <button type="button" onclick="closeOrderFormPopup()" aria-label="Close Order Form"
+              class="absolute top-3.5 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-black text-lg flex items-center justify-center">
+        &times;
+      </button>
+
+      <div class="text-center mb-4">
+        <span class="inline-block bg-amber-100 border border-terracottaWarm/35 text-terracottaWarm font-extrabold text-[10px] sm:text-xs px-3 py-0.5 rounded-full uppercase tracking-wider">
+          Free Cash On Delivery • 2–3 Days Delivery
+        </span>
+        <h3 class="font-display text-xl sm:text-2xl font-black text-emeraldDeep mt-1.5">
+          Complete Your Order
+        </h3>
+        <p class="text-slate-700 text-xs sm:text-sm urdu-compact" dir="rtl">
+          تفصیلات درج کریں اور نیچے بٹن دبا کر آرڈر کنفرم کریں
+        </p>
+      </div>
+
+      <form id="popup-order-form" onsubmit="proceedToConfirmStep(event)" class="space-y-3">
+        <div>
+          <label class="flex justify-between items-center text-xs font-bold text-slate-800 mb-1">
+            <span>Select Package *</span>
+            <span class="urdu-compact text-emeraldRich" dir="rtl">پیکج منتخب کریں</span>
+          </label>
+          <select id="cust-package"
+                  class="w-full bg-white border-2 border-goldRoyal font-bold text-emeraldDeep rounded-xl px-3 py-2.5 text-xs sm:text-sm outline-none">
+            <option value="1 Bottle (20 Tablets) - Rs. 2,299">1 Bottle (20 Tablets) - Rs. 2,299</option>
+            <option value="2 Bottles (40 Tablets) - Rs. 4,400">2 Bottles (40 Tablets) - Rs. 4,400 (Save Rs. 198)</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="flex justify-between items-center text-xs font-bold text-slate-800 mb-1">
+              <span>Full Name *</span>
+              <span class="urdu-compact text-emeraldRich" dir="rtl">پورا نام</span>
+            </label>
+            <input type="text" id="cust-name" required placeholder="Apna poora naam"
+                   class="w-full bg-white border border-slate-300 focus:border-emeraldRich rounded-xl px-3 py-2.5 text-xs sm:text-sm outline-none" />
+          </div>
+
+          <div>
+            <label class="flex justify-between items-center text-xs font-bold text-slate-800 mb-1">
+              <span>Mobile / WhatsApp *</span>
+              <span class="urdu-compact text-terracottaWarm" dir="rtl">موبائل نمبر</span>
+            </label>
+            <input type="tel" id="cust-phone" required placeholder="03XXXXXXXXX" pattern="03[0-9]{9}"
+                   title="Please enter an 11-digit Pakistani mobile number starting with 03"
+                   class="w-full bg-white border border-slate-300 focus:border-terracottaWarm rounded-xl px-3 py-2.5 text-xs sm:text-sm font-mono font-bold outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label class="flex justify-between items-center text-xs font-bold text-slate-800 mb-1">
+            <span>City *</span>
+            <span class="urdu-compact text-sapphireSlate" dir="rtl">شہر</span>
+          </label>
+          <input type="text" id="cust-city" required placeholder="e.g. Karachi, Lahore, Islamabad"
+                 class="w-full bg-white border border-slate-300 focus:border-sapphireSlate rounded-xl px-3 py-2.5 text-xs sm:text-sm outline-none" />
+        </div>
+
+        <div>
+          <label class="flex justify-between items-center text-xs font-bold text-slate-800 mb-1">
+            <span>Complete Address *</span>
+            <span class="urdu-compact text-emeraldRich" dir="rtl">مکمل پتہ</span>
+          </label>
+          <input type="text" id="cust-address" required placeholder="House / Flat No, Street, Area"
+                 class="w-full bg-white border border-slate-300 focus:border-emeraldRich rounded-xl px-3 py-2.5 text-xs sm:text-sm outline-none" />
+        </div>
+
+        <div class="bg-emerald-50 border border-goldRoyal/45 rounded-xl px-3 py-2 text-[11px] font-bold text-emeraldDeep text-right" dir="rtl">
+          <span class="urdu-compact">🛡️ رازداری کی ضمانت: پارسل پر دوائی کا نام یا تفصیل ظاہر نہیں ہوتی۔</span>
+        </div>
+
+        <button type="submit"
+                class="vip-shimmer w-full bg-gradient-to-r from-emeraldDeep via-terracottaWarm to-emeraldRich animate-gradient-flow text-goldLight border-2 border-goldRoyal font-black py-3.5 rounded-xl text-xs sm:text-base uppercase tracking-wider shadow-xl">
+          Proceed to Confirm Order &rarr;
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- POP-UP 2: CONFIRM YOUR ORDER FINAL POP-UP -->
+  <div id="order-confirm-modal" class="hidden fixed inset-0 z-[60] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white border-2 border-goldRoyal rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4 animate-pop">
+      <div class="w-14 h-14 rounded-full bg-emerald-50 border-2 border-emeraldRich text-emeraldRich flex items-center justify-center mx-auto text-2xl">
+        📦
+      </div>
+      <div class="text-center">
+        <h3 class="font-display text-xl font-black text-emeraldDeep">Confirm Your Order</h3>
+        <p class="text-xs font-bold text-emeraldRich urdu-compact" dir="rtl">براہ کرم اپنے آرڈر کی تفصیلات کنفرم کریں</p>
+      </div>
+
+      <div class="bg-ivoryBg border border-goldRoyal/45 rounded-2xl p-3.5 text-xs space-y-1.5 text-slate-800">
+        <div><strong class="text-emeraldDeep">Name:</strong> <span id="m-name"></span></div>
+        <div><strong class="text-emeraldDeep">Phone:</strong> <span id="m-phone" class="font-mono"></span></div>
+        <div><strong class="text-emeraldDeep">Package:</strong> <span id="m-pkg" class="font-bold text-emerald-800"></span></div>
+        <div><strong class="text-emeraldDeep">Address:</strong> <span id="m-addr"></span></div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2.5">
+        <button type="button" onclick="backToEditOrder()"
+                class="py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-xs transition-all">
+          Edit / تبدیلی
+        </button>
+        <button type="button" id="final-submit-btn" onclick="submitOrderToSheets()"
+                class="vip-shimmer py-2.5 rounded-xl bg-emeraldDeep hover:bg-emeraldRich text-goldLight border border-goldRoyal font-black text-xs shadow-lg transition-all">
+          Confirm Order ✓
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-msg" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-emeraldDeep text-goldLight border border-goldRoyal px-5 py-3 rounded-2xl shadow-2xl text-xs sm:text-sm font-bold text-center"></div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lb-modal" class="hidden fixed inset-0 z-[70] bg-black/90 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox()">
+    <button type="button" onclick="closeLightbox()" class="absolute top-4 right-5 text-white text-4xl font-bold hover:text-goldLight">&times;</button>
+    <img id="lb-img" src="" alt="Preview" class="max-w-full max-h-[88vh] object-contain rounded-2xl shadow-2xl" onclick="event.stopPropagation()" />
+  </div>
+
+  <!-- Floating WhatsApp & Mobile Bottom Bar -->
+  <a href="https://wa.me/923150894064?text=Salam,%20mujhe%20AM%20Vitality%20Herbal%20Supplement%20ke%20baray%20mein%20maloomat%20chahiye."
+     target="_blank" rel="noopener noreferrer"
+     class="fixed bottom-16 sm:bottom-6 right-4 z-40 p-3.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xl border-2 border-white transition-transform hover:scale-110"
+     title="WhatsApp Support">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.124-.669-1.612-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 p-2 bg-white/95 backdrop-blur-md border-t border-goldRoyal/40 shadow-2xl">
+    <button type="button" onclick="openOrderFormPopup('1 Bottle (20 Tablets) - Rs. 2,299')"
+            class="vip-shimmer block w-full py-3 rounded-xl bg-gradient-to-r from-emeraldDeep via-terracottaWarm to-emeraldRich text-goldLight border border-goldRoyal text-center font-black text-xs uppercase tracking-wider">
+      Order Now — Rs. 2,299 (Free COD)
+    </button>
+  </div>
+
+  <script>
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwgxx2TKUrsW54MqBtXS6B4HoLOK0cU0-TAkRH6f-FDsAjA6hMP1IWTWfRjc1Gv8avA/exec";
+
+    let h = 1, m = 45, s = 20;
+    setInterval(() => {
+      if (s > 0) s--;
+      else {
+        s = 59;
+        if (m > 0) m--;
+        else { m = 59; if (h > 0) h--; }
+      }
+      document.getElementById('cd-h').textContent = String(h).padStart(2, '0');
+      document.getElementById('cd-m').textContent = String(m).padStart(2, '0');
+      document.getElementById('cd-s').textContent = String(s).padStart(2, '0');
+    }, 1000);
+
+    function switchProductImage(btnEl, imgSrc) {
+      const mainImg = document.getElementById('active-product-img');
+      if (!mainImg) return;
+      delete mainImg.dataset.fb;
+      mainImg.src = imgSrc;
+      document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active-thumb', 'border-goldRoyal'));
+      btnEl.classList.add('active-thumb', 'border-goldRoyal');
+    }
+
+    let selectedDetailPackNum = 1;
+    let selectedDetailPackage = '1 Bottle (20 Tablets) - Rs. 2,299';
+
+    function selectDetailPack(num) {
+      selectedDetailPackNum = num;
+      const c1 = document.getElementById('pkg-card-1');
+      const c2 = document.getElementById('pkg-card-2');
+      if (!c1 || !c2) return;
+      if (num === 1) {
+        selectedDetailPackage = '1 Bottle (20 Tablets) - Rs. 2,299';
+        c1.className = 'text-left p-3.5 rounded-2xl border-2 border-goldRoyal bg-amber-50/70 transition-all';
+        c2.className = 'text-left p-3.5 rounded-2xl border-2 border-slate-200 hover:border-goldRoyal bg-white transition-all';
+      } else {
+        selectedDetailPackage = '2 Bottles (40 Tablets) - Rs. 4,400';
+        c2.className = 'text-left p-3.5 rounded-2xl border-2 border-goldRoyal bg-amber-50/70 transition-all';
+        c1.className = 'text-left p-3.5 rounded-2xl border-2 border-slate-200 hover:border-goldRoyal bg-white transition-all';
+      }
+    }
+
+
+
+    function notifyComingSoon(productName) {
+      const toast = document.getElementById('toast-msg');
+      toast.textContent = `✦ ${productName} is Coming Soon! Stay tuned or WhatsApp us at +92 315 0894064.`;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3400);
+    }
+
+    function openOrderFormPopup(defaultPkg) {
+      const sel = document.getElementById('cust-package');
+      if (defaultPkg && sel) sel.value = defaultPkg;
+      document.getElementById('order-form-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      try {
+        if (typeof fbq === 'function') {
+          fbq('track', 'InitiateCheckout', { content_name: sel.value, currency: 'PKR', value: sel.value.includes('4,400') ? 4400 : 2299 });
+        }
+      } catch (e) {}
+    }
+
+    function closeOrderFormPopup() {
+      document.getElementById('order-form-modal').classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+
+    let orderPayload = null;
+
+    function proceedToConfirmStep(e) {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value.trim();
+      const phone = document.getElementById('cust-phone').value.trim();
+      const city = document.getElementById('cust-city').value.trim();
+      const address = document.getElementById('cust-address').value.trim();
+      const pkg = document.getElementById('cust-package').value;
+
+      if (!name || !phone || !city || !address) return;
+
+      orderPayload = {
+        name,
+        phone,
+        city,
+        address: `${address}, ${city}`,
+        quantity: pkg,
+        price: pkg.includes('4,400') ? 4400.00 : 2299.00
+      };
+
+      document.getElementById('m-name').textContent = orderPayload.name;
+      document.getElementById('m-phone').textContent = orderPayload.phone;
+      document.getElementById('m-pkg').textContent = orderPayload.quantity;
+      document.getElementById('m-addr').textContent = orderPayload.address;
+
+      document.getElementById('order-form-modal').classList.add('hidden');
+      document.getElementById('order-confirm-modal').classList.remove('hidden');
+    }
+
+    function backToEditOrder() {
+      document.getElementById('order-confirm-modal').classList.add('hidden');
+      document.getElementById('order-form-modal').classList.remove('hidden');
+    }
+
+    async function submitOrderToSheets() {
+      if (!orderPayload) return;
+      const btn = document.getElementById('final-submit-btn');
+      btn.disabled = true;
+      btn.textContent = 'Saving Order...';
+
+      const bodyData = {
+        name: orderPayload.name,
+        phone: orderPayload.phone,
+        address: orderPayload.address,
+        quantity: orderPayload.quantity,
+        date: new Date().toLocaleString('en-US', { timeZone: 'Asia/Karachi' })
+      };
+
+      try {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(bodyData),
+          keepalive: true
+        });
+      } catch (err) {
+        console.warn('Order dispatch:', err);
+      }
+
+      setTimeout(() => {
+        const nextUrl = `thank-you.html?name=${encodeURIComponent(orderPayload.name)}&phone=${encodeURIComponent(orderPayload.phone)}&val=${orderPayload.price}&pkg=${encodeURIComponent(orderPayload.quantity)}&city=${encodeURIComponent(orderPayload.city)}`;
+        window.location.href = nextUrl;
+      }, 900);
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lb-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      document.getElementById('lb-modal').classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+
+    (function syncActiveNav() {
+      const pageType = "home";
+      function setActive(state) {
+        const dHome = document.getElementById('nav-home');
+        const dProd = document.getElementById('nav-products');
+        const dAbout = document.getElementById('nav-about');
+        const mHome = document.getElementById('mnav-home');
+        const mProd = document.getElementById('mnav-products');
+        const mAbout = document.getElementById('mnav-about');
+        if (!dHome || !dProd || !dAbout) return;
+
+        dHome.className = "px-4 py-1.5 rounded-full text-slate-700 hover:bg-emerald-50 hover:text-emeraldDeep transition-all whitespace-nowrap";
+        dProd.className = "px-4 py-1.5 rounded-full text-slate-700 hover:bg-amber-50 hover:text-terracottaWarm transition-all whitespace-nowrap";
+        dAbout.className = "px-4 py-1.5 rounded-full text-slate-700 hover:bg-slate-100 hover:text-sapphireSlate transition-all whitespace-nowrap";
+
+        if (mHome && mProd && mAbout) {
+          mHome.className = "px-3.5 py-1.5 rounded-full bg-white text-slate-700 border border-slate-200 shrink-0";
+          mProd.className = "px-3.5 py-1.5 rounded-full bg-white text-slate-700 border border-slate-200 shrink-0";
+          mAbout.className = "px-3.5 py-1.5 rounded-full bg-white text-slate-700 border border-slate-200 shrink-0";
+        }
+
+        if (state === 'home') {
+          dHome.className = "px-4 py-1.5 rounded-full bg-gradient-to-r from-emeraldDeep to-emeraldRich text-goldLight shadow-sm ring-1 ring-goldRoyal/70 transition-all whitespace-nowrap";
+          if (mHome) mHome.className = "px-3.5 py-1.5 rounded-full bg-emeraldDeep text-goldLight shadow-sm ring-1 ring-goldRoyal/70 shrink-0";
+        } else if (state === 'products') {
+          dProd.className = "px-4 py-1.5 rounded-full bg-gradient-to-r from-terracottaWarm to-amber-600 text-white shadow-sm ring-1 ring-amber-300/70 transition-all whitespace-nowrap";
+          if (mProd) mProd.className = "px-3.5 py-1.5 rounded-full bg-terracottaWarm text-white shadow-sm shrink-0";
+        } else if (state === 'about') {
+          dAbout.className = "px-4 py-1.5 rounded-full bg-gradient-to-r from-sapphireSlate to-emeraldRich text-goldLight shadow-sm ring-1 ring-goldRoyal/70 transition-all whitespace-nowrap";
+          if (mAbout) mAbout.className = "px-3.5 py-1.5 rounded-full bg-sapphireSlate text-goldLight shadow-sm ring-1 ring-goldRoyal/70 shrink-0";
+        }
+      }
+
+      function refreshState() {
+        if (pageType === 'about') {
+          setActive('about');
+          return;
+        }
+        if (pageType === 'products') {
+          setActive('products');
+          return;
+        }
+        const prodSec = document.getElementById('all-products');
+        if (window.location.hash === '#all-products') {
+          setActive('products');
+          return;
+        }
+        if (prodSec) {
+          const rect = prodSec.getBoundingClientRect();
+          if (rect.top <= 160 && rect.bottom > 180) {
+            setActive('products');
+            return;
+          }
+        }
+        setActive('home');
+      }
+
+      window.addEventListener('hashchange', refreshState);
+      window.addEventListener('scroll', refreshState, { passive: true });
+      refreshState();
+    })();
+  </script>
+</body>
+</html>
